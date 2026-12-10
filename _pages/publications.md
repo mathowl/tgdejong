@@ -11,7 +11,7 @@ nav_order: 1
 - **T.G. de Jong**\*, H. Notsu, K. Nakajima. Harnessing omnipresent oscillator networks as a computational resource. *arXiv:2502.04818* [link](https://arxiv.org/abs/2502.04818) (Submitted) 
 - **T.G. de Jong**\*. Designing learning in high dimensional oscillator networks with low dimensional read-out. *arXiv:2509.00848* [link](https://arxiv.org/abs/2509.00848) (Submitted)
 - M. Zaman, E. Khan, **T.G. de Jong**\*. Reconstructing hidden attractors with reservoir computing. *arXiv:2611.22918* [link](https://arxiv.org/abs/2611.22918) (Submitted)
--S.P. Nainggolan, A. Mohiuddin, Y. Nakamura, H. Notsu, and **T.G. de Jong**\*. Regularity of the global attractor for reaction-diffusion transport of oxygen in a core--shell geometry. *arXiv:2612.08642v1* [link](https://arxiv.org/html/2612.08642v1) (Submitted)
+- S.P. Nainggolan, A. Mohiuddin, Y. Nakamura, H. Notsu, and **T.G. de Jong**\*. Regularity of the global attractor for reaction-diffusion transport of oxygen in a core--shell geometry. *arXiv:2612.08642v1* [link](https://arxiv.org/html/2612.08642v1) (Submitted)
 
 **Peer-reviewed:**
 - M. Potratzki, **T.G. de Jong**, M. Small, T. Broehl\*. (2026) Ordinal Pattern Transition Networks as a Symbolic Substrate for Reservoir Computing [link](https://doi.org/10.1063/5.0355934) (Featured paper, front cover) 
