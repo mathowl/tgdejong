@@ -21,7 +21,7 @@ social: true  # includes social icons at the bottom of the page
 
 I study how physical systems from coupled oscillators to fluids, can learn, remember and compute. 
 
-[Research](#Research) &middot [Eigenkeep](#Eigenkeep) &middot [Philosophy](#Philosophy) &middot [Community](#Community) &middot [Projects](#Projects) &middot [Talks](#Talks) &middot [Teaching](#Teaching)
+[Research](#Research) &middot; [Eigenkeep](#Eigenkeep) &middot; [Philosophy](#Philosophy) &middot; [Community](#Community) &middot; [Projects](#Projects) &middot; [Talks](#Talks) &middot; [Teaching](#Teaching)
 
 
 <h3 id='Research'>Research & Academia</h3> 
