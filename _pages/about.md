@@ -19,13 +19,16 @@ social: true  # includes social icons at the bottom of the page
 ---
 
 
-I work at the intersection of mathematics, artificial intelligence, and emerging computing technologies, bridging fundamental research and real-world applications.
+I study how physical systems from coupled oscillators to fluids, can learn, remember and compute. 
 
-### Research & Academia
+[Research](#Research) &middot [Eigenkeep](#Eigenkeep) &middot [Philosophy](#Philosophy) &middot [Community](#Community) &middot [Projects](#Projects) &middot [Talks](#Talks) &middot [Teaching](#Teaching)
+
+
+<h3 id='Research'>Research & Academia</h3> 
 
 My research focuses on dynamical systems, applied mathematics, and unconventional computing, with a particular interest in the mathematical foundations of physical reservoir computing. I actively build international research collaborations and contribute to mathematics education.
 
-### Eigenkeep — AI. Private by Design.
+<h3 id='Eigenkeep'>Eigenkeep — AI. Private by Design.</h3>
 
 Through Eigenkeep, we aim to bring advances in artificial intelligence into practice by developing tailored, privacy-focused AI solutions that give organizations greater control over their computing infrastructure and data.
 
@@ -54,20 +57,21 @@ Through Eigenkeep, we aim to bring advances in artificial intelligence into prac
 
 
 
-
 <hr />
 <h4>
 I am open to new academic and industry opportunities starting in spring 2027, particularly those that bring together applied mathematics, artificial intelligence, and emerging computing technologies. I welcome conversations about potential positions and research collaborations.
 </h4>
 <hr />
 
-### Research Community
+
+<h3 id='Community'>Research Community</h3>
 
 I am an organizer of the [Differential Equations for Data Science (DEDS)](https://scheme.hn/deds/) seminar. If you are interested in receiving seminar announcements, you can join our [mailing list](https://groups.google.com/forum/#!forum/deds-ku/join).
 
 I also co-organize the [Dynamical Systems Study Group](https://mathowl.github.io/tgdejong/community/), an open, international online study group. Please feel free to contact me if you are interested in participating.
 
-### Scientific Philosophy
+
+<h3 id='Philosophy'>Scientific Philosophy</h3>
 
 As a first-generation university graduate from a working-class background, I strongly believe in a grassroots approach to science. I advocate for greater research investment in developing countries, where expanding access to scientific resources and opportunities can have a transformative societal impact.
 
@@ -75,7 +79,7 @@ I am a strong supporter of open-source research, open scientific communities, an
 
 
 
-**Current projects:**
+<h3 id='Projects'>Projects</h3>
 <ul>
     <li> Harnessing omnipresent oscillators networks as computational resource: <a href ="https://www.kohei-nakajima.com/">Kohei Nakajima (U of Tokyo) </a>, <a href = "https://scheme.hn/"> Hirofumi Notsu (Kanazawa U) </a> </li>
     <li> Biomath (replicating oscillators): <a href="https://sites.google.com/edu.k.u-tokyo.ac.jp/ayumiozawa/home"> Ayumi Ozawa (JAMSTEC) </a>, <a href = "https://www.simonsfoundation.org/people/matthew-smart/"> Matthew Smart (Flatiron Institute)</a>, <a href = "https://www.simonsfoundation.org/people/hayden-nunley/">Hayden Nunley (Flatiron Institute)</a>, Ahmad Mohiuddin (Kanazawa U),  Oussama Ounissi (Kanazawa U)</li>
@@ -94,6 +98,12 @@ I am a strong supporter of open-source research, open scientific communities, an
 </ul>
 
 Collaborators not mentioned above:  <a href ="https://www.math.rug.nl/~broer/">Henk Broer (U of Groningen)</a>, <a href="https://sites.google.com/view/nozomiakashi/">Nozomi Akashi (Kyoto U)</a>, <a href="https://researchmap.jp/tomohiro-taniguchi">Tomohiro Taniguchi (AIST)</a>, <a href="https://www.tue.nl/en/research/researchers/georg-prokert">Georg Prokert (TU Eindhoven)</a>, <a href="https://www.few.vu.nl/~jhulshof/">Joost Hulshof (VU Amsterdam)</a>, <a href="https://sites.google.com/site/pjpvmeurs/">Patrick van Meurs (Kanazawa U)</a>, <a href = "https://www.math.rug.nl/~alef/"> Alef Sterk (U of Groningen) </a>
+
+
+
+<h3 id='Talks'>Scientific Talks</h3>
+
+
 
 **Touring calendar (in-person talks,seminars etc. maintained since Summer 2025):**
 
@@ -114,7 +124,7 @@ Collaborators not mentioned above:  <a href ="https://www.math.rug.nl/~broer/">H
   <li>2025-07-29: ECC11, Tokyo U </li>
 </ul>
 
-**Online talks (maintained since Winter 2026):**
+**Online (maintained since Winter 2026):**
 
 <ul>
   <li>2026-11-16: Research seminar, IRCN, U of Tokyo (invitation of Prof Kazuyuki Aihara)</li>
@@ -148,7 +158,9 @@ Collaborators not mentioned above:  <a href ="https://www.math.rug.nl/~broer/">H
 
 **Refereeing:** I have written referee reports for the following journals among others: Complexity, Nonlinear Dynamics, Journal of Nonlinear Mathematical Physics, Neuromorphic Computing, Machine Learning: Science and Technology, Journal of Physics A: Mathematical and Theoretical.  
 
-**Teaching:** 
+
+<h3 id='Teaching'>Teaching</h3>
+
 <ul>
   <li>2026/2027 - S1(Fall): Adjunct Assistant Professor (Temple U JP) - Intermediate Algebra (MATH 0702)  </li>
   <li>2026/2027 - S1(Fall): Adjunct Assistant Professor (Temple U JP) - Calculus (MATH 1041)  </li>

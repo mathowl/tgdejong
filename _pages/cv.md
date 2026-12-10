@@ -117,7 +117,7 @@ nav_order: 5
   </div>
 
   <div class="cv-entry">
-    <div class="cv-date">2023–Present</div>
+    <div class="cv-date">2023–2026</div>
     <div>
       <div class="cv-role">
         Postdoctoral Researcher
