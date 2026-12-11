@@ -296,8 +296,7 @@ nav_order: 5
     <div>
       <div class="cv-role">Journal Refereeing</div>
       <div class="cv-detail">
-        Applied mathematics, nonlinear dynamics,
-        machine learning and unconventional computing.
+Referee reports for the following journals among others: Complexity, Nonlinear Dynamics, Journal of Nonlinear Mathematical Physics, Neuromorphic Computing, Machine Learning: Science and Technology, Journal of Physics A: Mathematical and Theoretical.
       </div>
     </div>
   </div>
