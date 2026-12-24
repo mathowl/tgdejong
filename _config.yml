@@ -163,6 +163,8 @@ disqus_shortname: al-folio # put your disqus shortname
 # -----------------------------------------------------------------------------
 
 collections:
+  book_reviews:
+    output: false
   news:
     defaults:
       layout: post

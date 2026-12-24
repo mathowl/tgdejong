@@ -1,0 +1,72 @@
+.book-reviews {
+  .book-review {
+    display: grid;
+    grid-template-columns: 9rem minmax(0, 1fr);
+    gap: 1.75rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .book-review:first-child {
+    padding-top: 0;
+  }
+
+  .book-review:last-child {
+    border-bottom: 0;
+  }
+
+  .book-review-without-cover {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .book-review-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.2rem;
+  }
+
+  .book-review-details {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .book-review-details h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.5rem;
+  }
+
+  .book-review-author {
+    margin-bottom: 0.25rem;
+  }
+
+  .book-review-date {
+    margin-bottom: 1rem;
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+  }
+
+  .book-review-text {
+    font-size: 1rem;
+    line-height: 1.7;
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .book-reviews-empty {
+    line-height: 1.7;
+  }
+
+  @media (max-width: 480px) {
+    .book-review {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.25rem;
+    }
+
+    .book-review-cover {
+      width: 7rem;
+    }
+  }
+}

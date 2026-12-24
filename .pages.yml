@@ -1,0 +1,48 @@
+media:
+  input: assets/img/books
+  output: /assets/img/books
+
+content:
+  - name: book_reviews
+    label: Book reviews
+    type: collection
+    path: _book_reviews
+    filename: "{year}-{month}-{day}-{primary}.md"
+    subfolders: false
+    exclude:
+      - template.md
+    create:
+      label: New review
+    view:
+      primary: title
+      fields: [title, author, date, published]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Book title
+        type: string
+        required: true
+      - name: author
+        label: Author
+        type: string
+      - name: cover
+        label: Cover photo
+        type: image
+      - name: body
+        label: Your review
+        type: rich-text
+        required: true
+      - name: date
+        label: Review date
+        type: date
+      - name: published
+        label: Publish on website
+        type: boolean
+        default: true
+        description: Turn off to keep this review off the Book reviews page.
+
+settings:
+  content:
+    merge: true
