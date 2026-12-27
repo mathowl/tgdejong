@@ -21,8 +21,6 @@ social: true  # includes social icons at the bottom of the page
 
 I study how physical systems from coupled oscillators to fluids, can learn, remember and compute. 
 
-<a href="https://open.spotify.com/user/{{ site.spotify_id }}" title="My Spotify profile" aria-label="My Spotify profile" style="display:inline-flex;align-items:center;gap:6px;vertical-align:middle;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#1DB954"/><g fill="none" stroke="#fff" stroke-linecap="round"><path d="M5 9c4.5-1.6 9.5-1.1 14 1.5" stroke-width="2"/><path d="M6.5 12.5c3.6-1.2 7.8-.8 11 1.2" stroke-width="1.7"/><path d="M8 16c2.7-.9 5.7-.6 8.1.8" stroke-width="1.4"/></g></svg><span>Spotify</span></a>
-
 [Research](#Research) &middot; [Eigenkeep](#Eigenkeep) &middot; [Philosophy](#Philosophy) &middot; [Community](#Community) &middot; [Projects](#Projects) &middot; [Talks](#Talks) &middot; [Teaching](#Teaching)
 
 
