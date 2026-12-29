@@ -37,12 +37,22 @@
     <script src="{{ '/assets/js/dark_mode.js' | relative_url | bust_file_cache }}"></script>
     {% endif %}
 
-        <!-- MailerLite Universal -->
+    <!-- MailerLite: load only when a visitor requests the signup form. -->
     <script>
-        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-        ml('account', '2830757');
+      (function(w, d) {
+        var loading = false;
+        w.ml = w.ml || function() {
+          (w.ml.q = w.ml.q || []).push(arguments);
+          if (loading) return;
+          loading = true;
+          var script = d.createElement('script');
+          script.async = true;
+          script.src = 'https://assets.mailerlite.com/js/universal.js';
+          d.head.appendChild(script);
+        };
+        // Queue the account without loading MailerLite on page arrival.
+        w.ml.q = w.ml.q || [];
+        w.ml.q.push((function() { return arguments; })('account', '2830757'));
+      })(window, document);
     </script>
-    <!-- End MailerLite Universal -->
+    <!-- End MailerLite -->
